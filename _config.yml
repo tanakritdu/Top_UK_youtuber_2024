@@ -1,6 +1,6 @@
 title: Tanakrit
 
 show_download: True
-remote_theme: pages-theme/minimal
-plugsins:
+remote_theme: pages-theme/minimal@v0.2.0
+plugins:
 - jekyll-remote-theme
